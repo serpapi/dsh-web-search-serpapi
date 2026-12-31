@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SerpApi 网页搜索",
+    "description": "通过 SerpApi 搜索网页，可使用其 Search Index 或 Google 搜索结果。"
+  }
+}
